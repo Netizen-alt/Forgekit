@@ -1,0 +1,19 @@
+
+[package]
+name = "forgekit"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.27"
+anyhow = "1"
+parking_lot = "0.12"
+dirs = "5"
+walkdir = "2"
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = "z"
+
+#![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
